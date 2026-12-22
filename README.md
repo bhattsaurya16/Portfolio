@@ -2,19 +2,19 @@
 
 [Live portfolio](https://bhattsaurya16.github.io/Portfolio/)
 
-A responsive, dependency-free portfolio with research first, original projects, experience, education, and skills. Includes a generative canvas ribbon field, scroll reveals, pointer-reactive motion, and a persistent theme switch. Reduced-motion preferences disable continuous and interactive animation.
+A cinematic monochrome portfolio with an integrated portrait, scroll-linked motion, editorial research section, full-width project demonstrations and accessible reduced-motion controls.
 
-## Local development
+## Running locally
 
-Run `python -m http.server 8000` in the repository, then open http://localhost:8000. No installation or build step is needed.
+Run `python -m http.server 8000` and open http://localhost:8000. The site uses plain HTML, CSS, and JavaScript and needs no build step.
 
-- `index.html`: sections, content, metadata, and links
-- `style.css`: themes, responsive layout, transitions, and animation
-- `script.js`: navigation, theme, scroll effects, and canvas field
-- `saurya-portrait.webp`: current personal portrait
-- `travelbudgetfx-demo.mp4` and `travelbudgetfx-poster.webp`: original demonstration assets
-- `Saurya_Bhatt_Resume.pdf`: existing résumé
+- `index.html`: portfolio content and metadata
+- `style.css`: responsive layout, dark design system and motion
+- `script.js`: navigation, scroll-scrubbed hero, reveals, decorative canvas and motion preferences
+- `saurya-portrait.webp`: original user-supplied portrait
+- `travelbudgetfx-demo.mp4` and `travelbudgetfx-poster.webp`: original demo assets
+- `Saurya_Bhatt_Resume.pdf`: résumé
 
-Preserve relative paths for GitHub Pages under /Portfolio/. Update the CSS and JS query versions when publishing changes.
+Research illustrations are abstract decorations, not empirical results. The video and résumé use relative asset paths for GitHub Pages under /Portfolio/. Update stylesheet/script version queries after publishing changes.
 
-[LinkedIn](https://www.linkedin.com/in/saurya-bhatt-8b2b54382/) · [GitHub](https://github.com/bhattsaurya16) · [Email](mailto:bhattsaurya17@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/saurya-bhatt-8b2b54382/) · [GitHub](https://github.com/bhattsaurya16)
